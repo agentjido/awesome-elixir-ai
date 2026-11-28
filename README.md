@@ -108,6 +108,7 @@ Quick overview of how the pieces fit together:
 
 *Retrieval Augmented Generation, chunking, and embedding pipelines.*
 
+- [Arcana](https://github.com/georgeguimaraes/arcana) - Embeddable RAG library for Elixir and Phoenix with agentic pipelines and a dashboard.
 - [Rag](https://github.com/bitcrowd/rag) - Library for building Retrieval Augmented Generation (RAG) systems with support for vector stores like pgvector and chroma.
 - [TextChunker](https://github.com/revelrylabs/text_chunker_ex) - Semantic text chunking library optimized for vector embedding and RAG applications.
 
