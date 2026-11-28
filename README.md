@@ -125,6 +125,7 @@ Quick overview of how the pieces fit together:
 
 - [DeepEvalEx](https://github.com/holsee/deep_eval_ex) - LLM evaluation framework benefiting from Elixir concurrency model with metrics for faithfulness, hallucination detection, answer relevancy, and RAG-specific evaluation. Output compliance with DeepEval standard for ecosystem integration.
 - [Evals](https://github.com/ash-project/evals) - Tool for evaluating AI language models on Elixir code generation with side-by-side model comparisons and automated testing.
+- [Tribunal](https://github.com/georgeguimaraes/tribunal) - Elixir framework for evaluating LLM outputs and detecting hallucinations.
 
 ## AI Development Tools
 
