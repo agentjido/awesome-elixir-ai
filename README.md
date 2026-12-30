@@ -142,6 +142,7 @@ Quick overview of how the pieces fit together:
 - [Crawly](https://github.com/elixir-crawly/crawly) - Powerful Elixir web crawler for building corpora and data extraction pipelines.
 - [Explorer](https://github.com/elixir-explorer/explorer) - Series and dataframes for data exploration in Elixir. Essential for preprocessing and feature pipelines.
 - [Floki](https://github.com/philss/floki) - HTML parser for extraction pipelines.
+- [undoc](https://github.com/eduardperreca/undoc) - Converts PDF, Word, PowerPoint, Excel, EPUB, HTML, and email to Markdown for LLMs in pure Elixir, with chunks for embeddings.
 
 ## Speech & Audio
 
